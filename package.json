@@ -1,0 +1,16 @@
+{
+  "name": "blueprint",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node local.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@mozilla/readability": "0.6.0",
+    "esbuild": "0.28.2",
+    "ipaddr.js": "2.5.0",
+    "linkedom": "0.18.15"
+  }
+}

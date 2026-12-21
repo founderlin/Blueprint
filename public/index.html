@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN" style="--accent:#aa2f28;--tint:#fff2ed">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blueprint · 图解方案</title><meta name="theme-color" content="#f7f6f2">
+  <link rel="icon" href="/mascot.png"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/product.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="bar"><a class="brand" href="/"><span class="brand-mark"></span>Blueprint<span class="brand-sub">图解方案</span></a><div class="bar-actions"><span id="storage">我的作品</span><button id="settings" class="quiet">设置</button></div></header>
+  <main>
+    <section id="home" class="home">
+      <div class="intro"><div><h1>把说清楚的事，<br>画清楚<span>.</span></h1><p>贴进一段讨论。把流程、分支和说明放在一张工作纸上。</p></div><img class="hero-mascot" src="/mascot.png" alt="朱红画家帽与米白绒毛角色" width="202" height="202"></div>
+      <form id="entry" class="entry"><label for="source">讨论或技术文档</label><textarea id="source" placeholder="例如：两条检测支路共用一台上料机，存疑品进入人工复检…" rows="3" required></textarea>
+        <div class="entry-footer"><div class="entry-links"><button type="button" id="sample" class="link">打开示例</button><button id="import" class="link" type="button">导入文件</button><button id="blank" class="link" type="button">空白方案</button></div><button class="primary" type="submit">画出方案</button></div>
+      </form>
+      <section class="recent"><div class="section-head"><h2>最近作品</h2></div><div id="recent"></div></section>
+    </section>
+    <section id="workspace" class="workspace" hidden>
+      <div class="workbar"><button id="back" class="quiet">作品列表</button><span id="saved" role="status"></span><div class="work-actions"><button id="history">历史版本</button><button id="export" class="primary">外发预览</button></div></div>
+      <div class="paper studio"><div class="dochead"><h2 id="work-title"></h2><div class="taskbar"><button id="add">加节点</button><button id="connect">连线</button><button id="revise" class="primary">AI 改稿</button></div></div><section id="visual" aria-label="流程图"></section><h2 class="small-head">流程说明</h2><section id="notes"></section></div>
+    </section>
+  </main>
+  <input id="file" type="file" accept=".txt,.md,.json" hidden><div id="notice" class="notice" role="status" hidden></div><dialog id="dialog"></dialog>
+</body></html>
